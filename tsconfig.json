@@ -4,6 +4,11 @@
   "compileOnSave": false,
   "compilerOptions": {
     "strict": true,
+    "paths": {
+      "hxb-design-library": [
+        "./dist/hxb-design-library"
+      ]
+    },
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
     "noImplicitReturns": true,
@@ -22,5 +27,19 @@
     "typeCheckHostBindings": true,
     "strictTemplates": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/hxb-design-library/tsconfig.lib.json"
+    },
+    {
+      "path": "./projects/hxb-design-library/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/consumer-app/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/consumer-app/tsconfig.spec.json"
+    }
+  ]
 }
